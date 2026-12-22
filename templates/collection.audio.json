@@ -1136,6 +1136,12 @@
           "settings": {
             "collection": "bulk-cable"
           }
+        },
+        "featured_collection_gX6gqy": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "cable-drum"
+          }
         }
       },
       "block_order": [
@@ -1143,7 +1149,8 @@
         "featured_collection_pVqGR7",
         "featured_collection_pPrycC",
         "featured_collection_CfYHAk",
-        "featured_collection_8hbbf9"
+        "featured_collection_8hbbf9",
+        "featured_collection_gX6gqy"
       ],
       "name": "t:sections.collection-list.presets.name",
       "settings": {

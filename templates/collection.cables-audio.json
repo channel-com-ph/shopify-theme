@@ -71,6 +71,12 @@
           "settings": {
             "collection": "bulk-cable"
           }
+        },
+        "featured_collection_zmCYVg": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "cable-drum"
+          }
         }
       },
       "block_order": [
@@ -78,7 +84,8 @@
         "featured_collection_QK3Ewe",
         "featured_collection_rHyJpx",
         "featured_collection_teLFHY",
-        "featured_collection_xRkXbJ"
+        "featured_collection_xRkXbJ",
+        "featured_collection_zmCYVg"
       ],
       "settings": {
         "title": "AUDIO CABLES",
