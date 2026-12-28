@@ -308,7 +308,7 @@
       "duties_included_taxes_at_checkout_shipping_at_checkout_without_policy": "Duties included. Taxes, discounts and shipping calculated at checkout.",
       "taxes_at_checkout_shipping_at_checkout_with_policy_html": "Taxes, discounts and <a href=\"{{ link }}\">shipping</a> calculated at checkout.",
       "taxes_at_checkout_shipping_at_checkout_without_policy": "Taxes, discounts and shipping calculated at checkout.",
-      "taxes_and_shipping_at_checkout": "VAT-inclusive. Check availability before ordering.",
+      "taxes_and_shipping_at_checkout": "VAT-inclusive. Please contact our sales team to confirm product availability before ordering.",
       "headings": {
         "product": "Product",
         "price": "Price",
